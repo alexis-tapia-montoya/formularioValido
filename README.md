@@ -16,3 +16,4 @@ INSERT INTO usuarios (nombre, email, contrasena) VALUES
 ('María López', 'mlopez@email.com', 'acceso789');
 
 ```
+fuera de esto en caso de no funcionar ejecutar en la terminal cd formulario-validado-main para poder estar dentro de la carpeta ya trabajando al ejectura node server.js
